@@ -1,5 +1,3 @@
-# TimeBlocks プライバシーポリシー
-
 **TimeBlocks**（`com.timeblocks.app`）  
 最終更新: 2026年8月22日  
 運営者: Aegis Studio
